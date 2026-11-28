@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FiltroConcienciaApp</string>
+    <string name="descripcion_servicio">Analiza los mensajes escritos en aplicaciones de mensajería para evitar envíos impulsivos u ofensivos.</string>
+</resources>
